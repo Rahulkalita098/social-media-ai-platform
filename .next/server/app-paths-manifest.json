@@ -1,0 +1,12 @@
+{
+  "/page": "app/page.js",
+  "/(app)/w/[workspaceId]/studio/page": "app/(app)/w/[workspaceId]/studio/page.js",
+  "/(app)/w/[workspaceId]/studio/ai/page": "app/(app)/w/[workspaceId]/studio/ai/page.js",
+  "/(app)/w/[workspaceId]/publishing/page": "app/(app)/w/[workspaceId]/publishing/page.js",
+  "/(app)/w/[workspaceId]/analytics/page": "app/(app)/w/[workspaceId]/analytics/page.js",
+  "/(app)/dashboard/page": "app/(app)/dashboard/page.js",
+  "/(app)/workspaces/page": "app/(app)/workspaces/page.js",
+  "/(app)/w/[workspaceId]/notifications/page": "app/(app)/w/[workspaceId]/notifications/page.js",
+  "/(app)/w/[workspaceId]/social-accounts/page": "app/(app)/w/[workspaceId]/social-accounts/page.js",
+  "/(app)/w/[workspaceId]/business-profile/page": "app/(app)/w/[workspaceId]/business-profile/page.js"
+}
